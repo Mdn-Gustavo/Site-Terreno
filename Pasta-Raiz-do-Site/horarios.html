@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./Img/1-d3ef3c55.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./Css/style2.css">
+    <title>Horarios</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header class="bt-header">
+        <div class="bt-header-top">
+
+            <div class="bt-logo-wrapper">
+                <div class="bt-logo-circle">
+                    <img src="./Img/tennis.png" alt="Logo Beach Tennis">
+                </div>
+            </div>
+
+            <div class="bt-actions bt-actions-left">
+                <a href="sobre.html" class="bt-btn">Sobre nós</a>
+                <a href="contato.html" class="bt-btn">Contato</a>
+            </div>
+
+            <div class="bt-actions bt-actions-right">
+                <a href="cadastro.html" class="bt-btn">Cadastrar-se</a>
+                <a href="professor.html" class="bt-btn">Login</a>
+            </div>
+        </div>
+
+        <nav class="bt-main-nav">
+            <a href="home.html">Início</a>
+            <a href="horarios.html">Horários</a>
+            <a href="areas.html">Áreas</a>
+            <a href="aluno.html">Alunos</a>
+            <a href="eventos.html">Eventos</a>
+            <a href="esportes.html">Esportes</a>
+    </header>
+
+    <div class="page">
+        <div class="schedule-card">
+            <div class="schedule-topbar">
+                <div class="search-box">
+                    <input type="text" placeholder="Procurando?">
+                    <button class="search-btn">🔍</button>
+                </div>
+
+                <div class="status-pill">
+                    <span class="status-dot"></span>
+                    <span class="status-text">funcionando &gt;</span>
+                </div>
+            </div>
+
+            <div class="schedule-tabs">
+                <button class="schedule-tab active">
+                    📅 Horarios de agendamento
+                </button>
+            </div>
+
+            <div class="schedule-table">
+                <div class="schedule-request">
+                    <label>
+                        Data:
+                        <input type="date" id="ag-data">
+                    </label>
+
+                    <label>
+                        Hora:
+                        <input type="time" id="ag-hora">
+                    </label>
+
+                    <button id="btn-solicitar">
+                        Solicitar horário
+                    </button>
+                </div>
+
+                <p id="agendamento-info" class="agendamento-info"></p>
+
+                <div class="schedule-row">
+                    <div class="day">DOMINGO</div>
+                    <div class="slots">Sem agendamento</div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="day">SEGUNDA-FEIRA</div>
+                    <div class="slots">07:00 - 08:00</div>
+                    <div class="slots">08:00 - 09:00</div>
+                    <div class="slots">18:00 - 19:00</div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="day">TERÇA-FEIRA</div>
+                    <div class="slots">09:00 - 10:00</div>
+                    <div class="slots">14:00 - 15:00</div>
+                    <div class="slots">------ --------</div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="day">QUARTA-FEIRA</div>
+                    <div class="slots">------ --------</div>
+                    <div class="slots">16:00 - 17:00</div>
+                    <div class="slots">18:30 - 19:30</div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="day">QUINTA-FEIRA</div>
+                    <div class="slots">------ --------</div>
+                    <div class="slots">10:00 - 11:00</div>
+                    <div class="slots">19:00 - 20:00</div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="day">SEXTA-FEIRA</div>
+                    <div class="slots">06:00 - 07:00</div>
+                    <div class="slots">07:00 - 08:00</div>
+                    <div class="slots">17:00 - 18:00</div>
+                </div>
+
+                <div class="schedule-row">
+                    <div class="day">SABADO</div>
+                    <div class="slots">08:00 - 09:00</div>
+                    <div class="slots">09:00 - 10:00</div>
+                    <div class="slots">10:00 - 11:00</div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            
+            <div class="footer-social">
+                <p class="footer-label">Redes sociais</p>
+                <div class="footer-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h4>Sobre a academia</h4>
+                    <p>Beach tennis para todos os níveis, do iniciante ao avançado, com
+                        professores certificados e aulas em grupos reduzidos.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Informações úteis</h4>
+                    <p>Rua Exemplo, 123 – Curitiba/PR<br>
+                        (41) 99999-9999<br>
+                        atendimento@beachtennisclub.com</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quer jogar com a gente?</h4>
+                    <p>Agende uma aula experimental e descubra por que o beach tennis
+                        é o esporte mais divertido da praia para a cidade.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2025 Beach Tennis Club. Todos os direitos reservados.</span>
+            <span>Projeto acadêmico – Área do Aluno / Funcionário</span>
+        </div>
+    </footer>
+
+
+    <script src="./Js/script.js"></script>
+</body>
+
+</html>

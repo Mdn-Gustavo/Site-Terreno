@@ -1,0 +1,442 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+body {
+  background: #cfcfcf;
+}
+
+.bt-header {
+  width: 100%;
+}
+
+.bt-header-top {
+  position: relative;
+  height: 150px;
+  background: #537c60;
+  overflow: hidden;
+}
+
+.bt-header-top::before,
+.bt-header-top::after {
+  content: "";
+  position: absolute;
+  top: -160px;
+  width: 380px;
+  height: 380px;
+  background: #3f633f;
+  border-radius: 50%;
+  z-index: 0;
+}
+
+.bt-header-top::before {
+  left: -120px;
+}
+
+.bt-header-top::after {
+  right: -120px;
+}
+
+.bt-logo-wrapper {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  pointer-events: none;
+}
+
+.bt-logo-circle {
+  width: 120px;
+  height: 120px;
+  background: #d4894c;
+  border-radius: 0 0 999px 999px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.bt-logo-circle img {
+  max-height: 80px;
+}
+
+.bt-actions {
+  position: absolute;
+  top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1;
+}
+
+.bt-actions-left {
+  left: 24px;
+}
+
+.bt-actions-right {
+  right: 24px;
+}
+
+.bt-btn {
+  background: #7d9f70;
+  padding: 8px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.bt-btn:hover {
+  filter: brightness(1.05);
+}
+
+.bt-main-nav {
+  background: #e6d5bf;
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 14px 16px;
+}
+
+.bt-main-nav a {
+  text-decoration: none;
+  color: #8a4747;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 18px;
+}
+
+.bt-main-nav a:hover {
+  text-decoration: underline;
+}
+
+.bt-content-mock {
+  min-height: 300px;
+  background: #cfcfcf;
+  padding: 20px;
+}
+
+.page {
+  min-height: 100vh;
+  background: #d8d8d8;
+  padding: 24px 40px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.schedule-card {
+  background: #ffffff;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+.schedule-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: #d0d0d0;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f4f4f4;
+  border-radius: 999px;
+  padding: 4px 10px;
+  width: 260px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  flex: 1;
+  font-size: 13px;
+}
+
+.search-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #f4f4f4;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #111111;
+}
+
+.status-text {
+  font-size: 13px;
+}
+
+.schedule-tabs {
+  display: flex;
+  gap: 32px;
+  padding: 10px 24px 0;
+  background: #ffffff;
+  border-bottom: 1px solid #c0c0c0;
+}
+
+.schedule-tab {
+  border: none;
+  background: none;
+  font-size: 14px;
+  padding: 6px 0;
+  cursor: pointer;
+  position: relative;
+}
+
+.schedule-tab.active {
+  font-weight: 600;
+}
+
+.schedule-tab.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 3px;
+  background: #000000;
+}
+
+.schedule-table {
+  padding: 18px 24px 32px;
+  font-size: 14px;
+}
+
+.schedule-row {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 10px;
+}
+
+.day {
+  width: 130px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.slots {
+  min-width: 90px;
+}
+
+.schedule-request {
+  padding: 0 24px 24px;
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+
+.schedule-request label {
+  display: flex;
+  flex-direction: column;
+}
+
+.schedule-request input {
+  margin-top: 4px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+#btn-solicitar {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 999px;
+  background: #00b73a;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#btn-solicitar:hover {
+  filter: brightness(1.05);
+}
+
+.agendamento-info {
+  padding: 0 24px 16px;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.site-footer {
+  background: #333333;
+  color: #ffffff;
+  font-size: 13px;
+  margin-top: 40px;
+}
+
+.footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 24px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.footer-social {
+  min-width: 160px;
+}
+
+.footer-label {
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-icons a {
+  color: #ffffff;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+.footer-icons a:hover {
+  color: #00b73a;
+}
+
+.footer-columns {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-column h4 {
+  font-size: 13px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.footer-column p {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444444;
+  padding: 6px 24px 8px;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11px;
+}
+
+@media (max-width: 768px) {
+  .page {
+    padding: 16px;
+  }
+
+  .schedule-card {
+    max-width: 100%;
+  }
+
+  .schedule-topbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .status-pill {
+    align-self: flex-start;
+  }
+
+  .schedule-tabs {
+    padding: 8px 16px 0;
+    overflow-x: auto;
+  }
+
+  .schedule-table {
+    padding: 12px 16px 24px;
+  }
+
+  .schedule-request {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .schedule-request label {
+    width: 100%;
+  }
+
+  .schedule-request input {
+    width: 100%;
+  }
+
+  #btn-solicitar {
+    width: 100%;
+    text-align: center;
+  }
+
+  .schedule-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .day {
+    width: 100%;
+  }
+
+  .slots {
+    min-width: 0;
+  }
+
+  .agendamento-info {
+    padding: 0 16px 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-inner {
+    flex-direction: column;
+  }
+
+  .footer-columns {
+    flex-direction: column;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
